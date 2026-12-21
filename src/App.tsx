@@ -259,6 +259,9 @@ function App() {
               <h3>Marvin Cariño</h3>
               <p>AI Operations Assistant<br />Data Entry &amp; Quality Assurance Specialist</p>
               <a href="mailto:marvincarino30@gmail.com">marvincarino30@gmail.com <span>↗</span></a>
+              <a href="tel:+639308721919">Mobile: +63 930 872 1919 <span>↗</span></a>
+              <a href="https://wa.me/639308721919" target="_blank" rel="noreferrer">WhatsApp: +63 930 872 1919 <span>↗</span></a>
+              <a href="https://www.linkedin.com/in/marvincarino45" target="_blank" rel="noreferrer">LinkedIn: linkedin.com/in/marvincarino45 <span>↗</span></a>
               <div className="contact-divider" />
               <span className="remote-label"><i /> REMOTE OPPORTUNITIES</span>
             </div>
