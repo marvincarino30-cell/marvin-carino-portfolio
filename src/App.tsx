@@ -208,7 +208,7 @@ function App() {
             <p className="lead">25 years of BPO experience across data and quality-focused roles.</p>
             <p>My career progression includes these roles:</p>
             <div className="career-path">
-              {['Data Technician', 'Lead Data Technician', 'Lead Quality Inspector', 'Data Entry Specialist'].map((role, index) => (
+              {['Data Technician', 'Lead Data Technician', 'Lead Quality Inspector', 'Data Entry Specialist', 'AI Context Operations Specialist'].map((role, index) => (
                 <div className="career-item" key={role}>
                   <span className="career-marker">{String(index + 1).padStart(2, '0')}</span>
                   <strong>{role}</strong>
